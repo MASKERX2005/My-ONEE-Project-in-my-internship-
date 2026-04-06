@@ -1,0 +1,3423 @@
+[{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e2e"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111360",
+  "NS": "CZC1388RSS",
+  "Matricule_affectataire": 11567,
+  "NomPrénom": "ENNOUSS ZOUHAIR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e2f"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131831",
+  "NS": "TRF32903R2",
+  "Matricule_affectataire": 7699,
+  "NomPrénom": "HAJJAJI NASR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e30"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131807",
+  "NS": "TRF32903YV",
+  "Matricule_affectataire": 11567,
+  "NomPrénom": "ENNOUSS ZOUHAIR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e31"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M58",
+  "Code_ONEE": "UC9246",
+  "NS": "SLMDBRKA",
+  "Matricule_affectataire": 7699,
+  "NomPrénom": "HAJJAJI NASR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e32"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170507",
+  "NS": "224C1730196",
+  "Matricule_affectataire": 11567,
+  "NomPrénom": "ENNOUSS ZOUHAIR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e33"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140367",
+  "NS": "ZDFBBJCF70000MW",
+  "Matricule_affectataire": 7699,
+  "NomPrénom": "HAJJAJI NASR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e34"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "SMART LINK",
+  "Modèle": "SMART LINK",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "US ZEGANGANE",
+  "NomPrénom": "US ZEGANGANE",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e35"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170452",
+  "NS": "T577H802431",
+  "Matricule_affectataire": 11567,
+  "NomPrénom": "ENNOUSS ZOUHAIR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e36"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140352",
+  "NS": "ZDFBBJCF700011R",
+  "Matricule_affectataire": 7699,
+  "NomPrénom": "HAJJAJI NASR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e37"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131844",
+  "NS": "TRF32903MX",
+  "Matricule_affectataire": 13065,
+  "NomPrénom": "BILAL ZAYKH",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e38"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111076",
+  "NS": "CZC1388RHL",
+  "Matricule_affectataire": 8773,
+  "NomPrénom": "ABDELKADER BELHADEF",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e39"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131803",
+  "NS": "TRF32903NC",
+  "Matricule_affectataire": 8773,
+  "NomPrénom": "ABDELKADER BELHADEF",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e3a"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111493",
+  "NS": "CZC1388RY4",
+  "Matricule_affectataire": 13248,
+  "NomPrénom": "KHALID KASMI",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e3b"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "NI",
+  "NS": "PC0AYZ0X",
+  "Matricule_affectataire": 9146,
+  "NomPrénom": "HASSAN AISSAOUI",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e3c"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "SIEMENS FUJITSU",
+  "Modèle": "PRIMERGY TX150 S6",
+  "Code_ONEE": "SRVUC1089",
+  "NS": "YK8B021722",
+  "Matricule_affectataire": 8773,
+  "NomPrénom": "ABDELKADER BELHADEF",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e3d"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "NI",
+  "NS": "224C1730173",
+  "Matricule_affectataire": 13248,
+  "NomPrénom": "KHALID KASMI",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e3e"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111484",
+  "NS": "Z5R9BADB701661",
+  "Matricule_affectataire": 8773,
+  "NomPrénom": "ABDELKADER BELHADEF",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e3f"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111188",
+  "NS": "Z5R9BADB700409",
+  "Matricule_affectataire": 9146,
+  "NomPrénom": "HASSAN AISSAOUI",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e40"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170445",
+  "NS": "T577H802409",
+  "Matricule_affectataire": 13248,
+  "NomPrénom": "KHALID KASMI",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e41"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI ",
+  "Modèle": "B431DN",
+  "Code_ONEE": "IL130147",
+  "NS": "AK19039690",
+  "Matricule_affectataire": 8773,
+  "NomPrénom": "ABDELKADER BELHADEF",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e42"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "NI",
+  "NS": "Z5R9BADB70539R",
+  "Matricule_affectataire": 13065,
+  "NomPrénom": "BILAL ZAYKH",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e43"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "NI",
+  "Modèle": "NI",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "US ZAIO",
+  "NomPrénom": "US ZAIO",
+  "Entité": "US ZAIO & GERANCE (HASSI B ,O SETOUTE,O DAOUD"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e44"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "NI",
+  "NS": "TRF32902Y0",
+  "Matricule_affectataire": 8496,
+  "NomPrénom": "AHMED AYADI",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e45"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "SMART LINK",
+  "Modèle": "SMART LINK",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "US SELOUANE ",
+  "NomPrénom": "US SELOUANE",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e46"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160525",
+  "NS": "ZDFBB8GH5A00JYT",
+  "Matricule_affectataire": 8496,
+  "NomPrénom": "AHMED AYADI ",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e47"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111225",
+  "NS": "CZC1388RND",
+  "Matricule_affectataire": 10811,
+  "NomPrénom": "SIKILLI ALI",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e48"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130042",
+  "NS": "TRF3120N8K",
+  "Matricule_affectataire": 11739,
+  "NomPrénom": "BRAHIM FADIL",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e49"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "NI",
+  "NS": "TRF3C902TF",
+  "Matricule_affectataire": 12343,
+  "NomPrénom": "AHLAM BOUDRA",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e4a"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131873",
+  "NS": "TRF32903S8",
+  "Matricule_affectataire": 10811,
+  "NomPrénom": "SIKILLI ALI",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e4b"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160669",
+  "NS": "PC0AYYX6",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "LOUAJ LAYLA",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e4c"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "SIEMENS FUJITSU",
+  "Modèle": "PRIMERGY TX150 S6",
+  "Code_ONEE": "SRVUC1063",
+  "NS": "YK8B021677",
+  "Matricule_affectataire": 10811,
+  "NomPrénom": "SIKILLI ALI",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e4d"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC 170588",
+  "NS": "076C1730009",
+  "Matricule_affectataire": 10811,
+  "NomPrénom": "SIKILLI Ali",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e4e"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160524",
+  "NS": "ZDFBB8GH5A00RFV",
+  "Matricule_affectataire": 10811,
+  "NomPrénom": "SIKILLI Ali",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e4f"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140370",
+  "NS": "ZDFBBJBF200020V",
+  "Matricule_affectataire": 12343,
+  "NomPrénom": "AHLAM BOUDRA",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e50"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3470D",
+  "Code_ONEE": "IL9080",
+  "NS": "4G50KCZB00288",
+  "Matricule_affectataire": 11739,
+  "NomPrénom": "BRAHIM FADIL",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e51"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140537",
+  "NS": "ZDFBBJCF70002NF",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "LOUAJ LAYLA",
+  "Entité": "US SELOUANE & GERANCE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e52"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131035",
+  "NS": "TRF329033M",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "BAJJOU AHMED",
+  "Entité": "US NADOR "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e53"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140353",
+  "NS": "ZDFBBJBF2000ECK",
+  "Matricule_affectataire": 10837,
+  "NomPrénom": "ALI AGHROUD",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e54"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI ",
+  "Modèle": "B431DN",
+  "Code_ONEE": "IL130003",
+  "NS": "AK17016645",
+  "NomPrénom": "SAID EL GOURARI",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e55"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140333",
+  "NS": "ZDFBBJCF70000WA",
+  "Matricule_affectataire": 10735,
+  "NomPrénom": "SAHLAOUI MOHAMED ",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e56"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160331",
+  "NS": "ZDFBBJCH3000XTW",
+  "Matricule_affectataire": 10835,
+  "NomPrénom": "MOHAMED BENMIMOUN ",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e57"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140423",
+  "NS": "ZDFBBJCF70001HN",
+  "Matricule_affectataire": 10833,
+  "NomPrénom": "ADARGHAL MOHAMED",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e58"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "NI",
+  "NS": "ZDGSBJAG4000FSX",
+  "Matricule_affectataire": 12948,
+  "NomPrénom": "HIND EDDAKIRI",
+  "Entité": "US NADOR",
+  "Remarque": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e59"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "ACER ",
+  "Modèle": "Veriton M4610G",
+  "Code_ONEE": "UC110919",
+  "NS": "PSVC4E310312601F769200",
+  "Matricule_affectataire": 10833,
+  "NomPrénom": "ADARGHAL MOHAMED",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e5a"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131219",
+  "NS": "TRF329039J",
+  "Matricule_affectataire": 10735,
+  "NomPrénom": "SAHLAOUI MOHAMED ",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e5b"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131845",
+  "NS": "TRF32903KC",
+  "Matricule_affectataire": 10814,
+  "NomPrénom": "SAID EL GOURARI",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e5c"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111168",
+  "NS": "CZC1388RLK",
+  "Matricule_affectataire": 10378,
+  "NomPrénom": "KASSRIOUI MOHAMED",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e5d"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE Desk 800 G1",
+  "Code_ONEE": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE",
+  "NS": "CZC5272W38",
+  "Matricule_affectataire": 12948,
+  "NomPrénom": "HIND EDDAKIRI",
+  "Entité": "US NADOR",
+  "Remarque": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENAN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e5e"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131805",
+  "NS": "TRF329040C",
+  "Matricule_affectataire": 10837,
+  "NomPrénom": "ALI AGHROUD",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e5f"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131806",
+  "NS": "TRF32903ZL",
+  "Matricule_affectataire": 10835,
+  "NomPrénom": "BENMIMOUN MOHAMED",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e60"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130131",
+  "NS": "TRF3120N7K",
+  "Matricule_affectataire": 10822,
+  "NomPrénom": "BENTALEB NOUR EDDINE",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e61"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131035",
+  "NS": "TRF329033M",
+  "Matricule_affectataire": 10827,
+  "NomPrénom": "CHARIF MOULAY ABDERRAHMAN",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e62"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160419",
+  "NS": "SPC0AZ3A9",
+  "Matricule_affectataire": 10755,
+  "NomPrénom": "HICHAM KABBOURI",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e63"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC 170559",
+  "NS": "315C1730131",
+  "Matricule_affectataire": 10814,
+  "NomPrénom": "SAID EL GOURARI",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e64"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140301",
+  "NS": "ZDFBBJBF20000EB",
+  "Matricule_affectataire": 10755,
+  "NomPrénom": "HICHAM KABBOURI ",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e65"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140400",
+  "NS": "ZDFBBJBF20003KX",
+  "Matricule_affectataire": 10378,
+  "NomPrénom": "MOHAMED KASSRIOUI ",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e66"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI MICROLINE",
+  "Modèle": "MX8100",
+  "Code_ONEE": "IML160005",
+  "NS": "6PT8R1611022",
+  "Matricule_affectataire": 10378,
+  "NomPrénom": "MOHAMED KASSRIOUI ",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e67"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI MICROLINE",
+  "Modèle": "MX8100",
+  "Code_ONEE": "IML160006",
+  "NS": "6PT8R1611010",
+  "Matricule_affectataire": 10378,
+  "NomPrénom": "MOHAMED KASSRIOUI ",
+  "Entité": "US NADOR",
+  "Remarque": "Envoyée au DP de BERKANE pour edition des factures (2022)"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e68"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170458",
+  "NS": "T577H802480",
+  "Matricule_affectataire": 10827,
+  "NomPrénom": "CHARIF MOULAY ABDERRAHMAN",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e69"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "DC 5700",
+  "Code_ONEE": "UC7273",
+  "NS": "CZC7330SLD",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "OMAR BAYOUD",
+  "Entité": "US NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e6a"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131033",
+  "NS": "TRF32902TV",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e6b"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111185",
+  "NS": "Z5R9BADB700284B",
+  "Matricule_affectataire": 9668,
+  "NomPrénom": "LAHCEN ABDELLAOUI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e6c"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160528",
+  "NS": "ZDFBB8GH5A00GMX",
+  "Matricule_affectataire": 10387,
+  "NomPrénom": "BOUJIDA MUSTAPHA",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e6d"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "14249D8355",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e6e"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13176D812D",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e6f"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13176D8120",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e70"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13177D8147",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e71"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111415",
+  "NS": "CZC1388RVL",
+  "Matricule_affectataire": 10386,
+  "NomPrénom": "BOUJIDA MUSTAPHA",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e72"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131849",
+  "NS": "TRF32902ST",
+  "Matricule_affectataire": 11567,
+  "NomPrénom": "ENNOUSS ZOUHAIR",
+  "Entité": "US ZEGANGANE & C/JAADAR & C/IKSANE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e73"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130686",
+  "NS": "TRF3160H1V",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "ABDELKADER AZRAKI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e74"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "NI",
+  "NS": "TRF31903WJ",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "GRYCH MOHAMED",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e75"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "NI",
+  "NS": "SPC0AYYRS",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "KAZARI RAJA",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e76"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170524",
+  "NS": "224C1730153",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "ABDELKADER AZRAKI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e77"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "NI",
+  "Modèle": "NI",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "US EL AROUIT",
+  "NomPrénom": "US EL AROUIT",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e78"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "CISCO",
+  "Modèle": "CISCO",
+  "Code_ONEE": "INVISIBLE",
+  "NS": "CAT0938Z1GY",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e79"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160779",
+  "NS": "SPC0AYZEP",
+  "Matricule_affectataire": 11853,
+  "NomPrénom": "MABROUK MOHAMMED",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e7a"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140517",
+  "NS": "ZDFBBJCF700036F",
+  "Matricule_affectataire": 49615,
+  "NomPrénom": "AHMED AISSAOUI",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e7b"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111369",
+  "NS": "Z5R9BADB701172",
+  "Matricule_affectataire": 11853,
+  "NomPrénom": "MABROUK MOHAMMED",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e7c"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140304",
+  "NS": "ZDFBBJCF700009Y",
+  "Matricule_affectataire": 49627,
+  "NomPrénom": "BELHOUARI NOUREDDINE",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e7d"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13177D80F6",
+  "Matricule_affectataire": 11853,
+  "NomPrénom": "MABROUK MOHAMMED",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e7e"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13175D8251",
+  "Matricule_affectataire": 11853,
+  "NomPrénom": "MABROUK MOHAMMED",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e7f"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131841",
+  "NS": "TRF32903KF",
+  "Matricule_affectataire": 49615,
+  "NomPrénom": "AHMED AISSAOUI",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e80"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130688",
+  "NS": "TRF3160H1W",
+  "Matricule_affectataire": 7735,
+  "NomPrénom": "GRARI MOHAMED",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e81"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131846",
+  "NS": "TRF32902VS",
+  "Matricule_affectataire": 49627,
+  "NomPrénom": "BELHOUARI NOUREDDINE",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e82"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE",
+  "NS": "CZC3048ST3",
+  "Matricule_affectataire": 13248,
+  "NomPrénom": "ASSOUKA OUMAIMA",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e83"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M58",
+  "Code_ONEE": "UC9482",
+  "NS": "LMDBRLB",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e84"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160596",
+  "NS": "SPC0AYZDE",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e85"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170580 ",
+  "NS": "068C1730217",
+  "Matricule_affectataire": 49615,
+  "NomPrénom": "AHMED AISSAOUI",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e86"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "NI",
+  "Modèle": "NI",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "US BNI ANSAR",
+  "NomPrénom": "US BNI ANSAR",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e87"
+  },
+  "Sous_famille ": "SWITCH ",
+  "Marque": "CISCO",
+  "Modèle": "SF220-24",
+  "Code_ONEE": "INVISIBLE",
+  "NS": "DNI210703H4",
+  "Matricule_affectataire": 11853,
+  "NomPrénom": "MABROUK MOHAMMED",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e88"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Matricule_affectataire": 49627,
+  "NomPrénom": "BELHOUARI NOUREDDINE",
+  "Entité": "US BNI ANSAR & FERKHANA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e89"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 8300 MT",
+  "Code_ONEE": "UC131809",
+  "NS": "TRF329033X",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "YOUSSEF MASTOURE",
+  "Entité": "STEP ZAIO"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e8a"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 8300 MT",
+  "Code_ONEE": "UC130687",
+  "NS": "TRF3160H49",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "ABDELKADER ABDELHAFID",
+  "Entité": "STEP ZAIO"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e8b"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML 3470 ND",
+  "Code_ONEE": "IL9079",
+  "NS": "4G50BKCZB00150W",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "YOUSSEF MASTOURE",
+  "Entité": "STEP ZAIO",
+  "Remarque": "IMPRIMANTE EN PANNE SERA RESTITUEE A DSI"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e8c"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140350",
+  "NS": "ZDFBBJBF20004PF ",
+  "Matricule_affectataire": 6043,
+  "NomPrénom": "EL MORSLI Abdelmajid",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e8d"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160514",
+  "NS": "ZDFBB8GH5A00L4N",
+  "Matricule_affectataire": 10651,
+  "NomPrénom": "MEKKAOUI-ALAOUI Lalla asma",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e8e"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111380",
+  "NS": "Z5R9BADB701190",
+  "Matricule_affectataire": 7506,
+  "NomPrénom": "ESSAHRAOUI M'hamed",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e8f"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131868",
+  "NS": "TRF32902ZS",
+  "Matricule_affectataire": 6043,
+  "NomPrénom": "EL MORSLI Abdelmajid",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e90"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130312",
+  "NS": "TRF3120N9W",
+  "Matricule_affectataire": 10651,
+  "NomPrénom": "MEKKAOUI-ALAOUI Lalla asma",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e91"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131222",
+  "NS": "TRF32902V4",
+  "Matricule_affectataire": "ND",
+  "NomPrénom": "YOUNSS BOUKNITR",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e92"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111240",
+  "NS": "CZC1388RNW",
+  "Matricule_affectataire": 7506,
+  "NomPrénom": "ESSAHRAOUI M'hamed",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e93"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160820",
+  "NS": "SPC0AYYYX",
+  "Matricule_affectataire": 6043,
+  "NomPrénom": "EL MORSLI Abdelmajid",
+  "Entité": "ST NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e94"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140392",
+  "NS": "ZDFBBJBF20003VW ",
+  "Matricule_affectataire": 13732,
+  "NomPrénom": "HAMZAOUI RACHIDA",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e95"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111278",
+  "NS": "Z51R9BADB700630T",
+  "Matricule_affectataire": 7700,
+  "NomPrénom": "MUSTAPHA MABTOUL",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e96"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13174D803A",
+  "Matricule_affectataire": 7700,
+  "NomPrénom": "MUSTAPHA MABTOUL",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e97"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111145",
+  "NS": "CZC1388RKT",
+  "Matricule_affectataire": 7700,
+  "NomPrénom": "MUSTAPHA MABTOUL",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e98"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131827",
+  "NS": "TRF32903M8",
+  "Matricule_affectataire": 13732,
+  "NomPrénom": "HAMZAOUI RACHIDA",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e99"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M58",
+  "Code_ONEE": "UC9035",
+  "NS": "SLMDBRYY",
+  "Matricule_affectataire": 7700,
+  "NomPrénom": "MUSTAPHA MABTOUL",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e9a"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC 160891",
+  "NS": "SPC0AYZ9Z",
+  "Matricule_affectataire": 13732,
+  "NomPrénom": "HAMZAOUI RACHIDA",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e9b"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC 160780",
+  "NS": "SPC0AYYWC",
+  "Matricule_affectataire": 13782,
+  "NomPrénom": "TAHA KADIRI",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e9c"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC 170559",
+  "NS": "315C1730131",
+  "Matricule_affectataire": 7700,
+  "NomPrénom": "MUSTAPHA MABTOUL",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e9d"
+  },
+  "Sous_famille ": "SWITCH ",
+  "Marque": "CISCO",
+  "Modèle": "SF220-24",
+  "Code_ONEE": "INVISIBLE",
+  "NS": "DNI210703H5",
+  "Matricule_affectataire": 7700,
+  "NomPrénom": "MUSTAPHA MABTOUL",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e9e"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170447",
+  "NS": "T577H802412",
+  "Matricule_affectataire": 13782,
+  "NomPrénom": "TAHA KADIRI",
+  "Entité": "C/RAS ELMAE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46e9f"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140543",
+  "NS": "ZDFBBJBF200030X ",
+  "Matricule_affectataire": 10826,
+  "NomPrénom": "OMAR LAHLOU",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea0"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160527",
+  "NS": "ZDFBB8GH5A00G7V",
+  "Matricule_affectataire": 10813,
+  "NomPrénom": "YOUSSEF BAILAL",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea1"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "NI",
+  "NS": "T577H802409",
+  "Matricule_affectataire": 10858,
+  "NomPrénom": "LAYLA KANAFI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea2"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160526",
+  "NS": "ZDFBBGH5A00H9T",
+  "Matricule_affectataire": 12239,
+  "NomPrénom": "RIDA ALLA ABDELALI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea3"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140374",
+  "NS": "ZDFBBJBF20006BJ",
+  "Matricule_affectataire": 10842,
+  "NomPrénom": "BAIDOU Abdellah",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea4"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140322",
+  "NS": "ZDFBBJBF20000VA",
+  "Matricule_affectataire": 10854,
+  "NomPrénom": "REDA ALLAH BOUAARBOUN ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea5"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140538",
+  "NS": "ZDFBBJCF700011R",
+  "Matricule_affectataire": 6763,
+  "NomPrénom": "JEBBARI EL MOKHTAR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea6"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL140330",
+  "NS": "ZDFBBJBF2000BRF",
+  "Matricule_affectataire": 10408,
+  "NomPrénom": "EL AJI ZOUHAIR",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea7"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140302",
+  "NS": "ZDFBBJBF20002RW",
+  "Matricule_affectataire": 10177,
+  "NomPrénom": "YOUNESS EL ATCHI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea8"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140307",
+  "NS": "ZDFBBJBF20000YJ ",
+  "Matricule_affectataire": 10855,
+  "NomPrénom": "HAFID KALLAH",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ea9"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL 140329",
+  "NS": "ZDFBBJBF2000DR",
+  "Matricule_affectataire": 9426,
+  "NomPrénom": "NOZHA ABDI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eaa"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140373",
+  "NS": "ZDFBBJBF200058J",
+  "Matricule_affectataire": 10243,
+  "NomPrénom": "YOUSSEF KHANNOUSSI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eab"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140335",
+  "NS": "ZDFBBJCF70000VY ",
+  "Matricule_affectataire": 10849,
+  "NomPrénom": "YASSINE JALAL",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eac"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111544",
+  "NS": "Z5R9BADB702003A",
+  "Matricule_affectataire": 10831,
+  "NomPrénom": "GADMY MOHAMED",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ead"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111379",
+  "NS": "Z5R9BADB701187",
+  "Matricule_affectataire": 10736,
+  "NomPrénom": "EL AZZOUZI ADIL",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eae"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL140550",
+  "NS": "ZDFBBJBF20004HR",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "En panne sera envoyée à la société de maintenance pour réparation "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eaf"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13176D8123",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb0"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13174D803B",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb1"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13177D8212",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb2"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13177D8158",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb3"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13176D8132",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb4"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13176D824C",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb5"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13177D80F0",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb6"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13175D8210",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb7"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13175D81D9",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb8"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13176D80F5",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eb9"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13175D81DE",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eba"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "14248D829C",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ebb"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13175D8155",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ebc"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "HONEYWELL ",
+  "Modèle": "99EX",
+  "Code_ONEE": "NI",
+  "NS": "13177D821A",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "DP NADOR ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ebd"
+  },
+  "Sous_famille ": "Périphérique",
+  "Marque": "NEC",
+  "Modèle": "VT46",
+  "Code_ONEE": "NI",
+  "NS": "4500074NM",
+  "Matricule_affectataire": 6763,
+  "NomPrénom": "MOKHTAR JEBBARI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ebe"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "ACER ",
+  "Modèle": "Veriton M4610G",
+  "Code_ONEE": "UC110983",
+  "NS": "PSVC4E310312601F049200",
+  "Matricule_affectataire": 10856,
+  "NomPrénom": "FATIMA KABBOURI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ebf"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "ACER ",
+  "Modèle": "Veriton M4610G",
+  "Code_ONEE": "UC110754",
+  "NS": "PSVC4E310312601E719200",
+  "Matricule_affectataire": 9824,
+  "NomPrénom": "MUSTAPHA ESBAI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec0"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131847",
+  "NS": "TRF32903W8",
+  "Matricule_affectataire": 10813,
+  "NomPrénom": "YOUSSEF BAILAL ",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec1"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131530",
+  "NS": "TRF32903M5",
+  "Matricule_affectataire": 10851,
+  "NomPrénom": "YOUSSEF AMAACH",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec2"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131848",
+  "NS": "TRF32902ZQ",
+  "Matricule_affectataire": 10179,
+  "NomPrénom": "AKASBI Hosseine",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec3"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131034",
+  "NS": "TRF329035C",
+  "Matricule_affectataire": 10858,
+  "NomPrénom": "LAYLA KANAFI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec4"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131237",
+  "NS": "TRF3290397",
+  "Matricule_affectataire": 10177,
+  "NomPrénom": "YOUNESS ATCHI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec5"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131484",
+  "NS": "TRF32903FP",
+  "Matricule_affectataire": 6763,
+  "NomPrénom": "MOKHTAR JEBBARI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec6"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131807",
+  "NS": "TRF32903YV",
+  "Matricule_affectataire": 10408,
+  "NomPrénom": "ZOUHIR EL AJI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec7"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131203",
+  "NS": "TRF32903DH",
+  "Matricule_affectataire": 10842,
+  "NomPrénom": "BAIDOU ABDELLAH",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec8"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130786",
+  "NS": "TRF3220XL7",
+  "Matricule_affectataire": 10816,
+  "NomPrénom": "CHKROUNI ABDELLATIF",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ec9"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131030",
+  "NS": "TRF329033R",
+  "Matricule_affectataire": 10849,
+  "NomPrénom": "JALAL YASSINE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eca"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131852",
+  "NS": "TRF32903W1",
+  "Matricule_affectataire": 9617,
+  "NomPrénom": "ABADI NAJIM",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ecb"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130785",
+  "NS": "TRF3220XM2",
+  "Matricule_affectataire": 10826,
+  "NomPrénom": "OMAR LAHLOU",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ecc"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131804",
+  "NS": "TRF32903YF",
+  "Matricule_affectataire": 10243,
+  "NomPrénom": "YOUSSEF KHANNOUSSI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ecd"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC130789",
+  "NS": "TRF3220XHX",
+  "Matricule_affectataire": 9426,
+  "NomPrénom": "ABDI NOZHA",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ece"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131830",
+  "NS": "TRF329031N",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "AMINE BOUCHABCHOUB",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ecf"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111246",
+  "NS": "CZC1388RP2",
+  "Matricule_affectataire": 10831,
+  "NomPrénom": "GADMY Mohamed",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed0"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131366",
+  "NS": "TRF32903PG",
+  "Matricule_affectataire": 10736,
+  "NomPrénom": "EL AZZOUZI ADIL",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed1"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131364",
+  "NS": "TRF32903S0",
+  "Matricule_affectataire": 10855,
+  "NomPrénom": "HAFID KALLAH",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed2"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 8200 MT",
+  "Code_ONEE": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE",
+  "NS": "CZC2409K99",
+  "Matricule_affectataire": 10831,
+  "NomPrénom": "GADMY MOHAMED",
+  "Entité": "DP NADOR",
+  "Remarque": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed3"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111222",
+  "NS": "CZC1388RN9",
+  "Matricule_affectataire": 10854,
+  "NomPrénom": "BOUARBOUN Rida-allah",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed4"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160447",
+  "NS": "SPC0AZ389",
+  "Matricule_affectataire": 13210,
+  "NomPrénom": "JAMAL MALEK",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed5"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "NI",
+  "NS": "SPC0AYZ7J",
+  "Matricule_affectataire": 9824,
+  "NomPrénom": "MUSTAPHA ESBAI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed6"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160730",
+  "NS": "SPC0AYZ1G",
+  "Matricule_affectataire": 13083,
+  "NomPrénom": "CHAARI OUMAIMA",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed7"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160294",
+  "NS": "SPC0AYZ7Z",
+  "Matricule_affectataire": 10408,
+  "NomPrénom": "ZOUHIR EL AJI",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed8"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160599",
+  "NS": "SPC0AYZHE",
+  "Matricule_affectataire": 12855,
+  "NomPrénom": "AJJAJI NOUREDDINE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ed9"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "ThinkCenter M73P",
+  "Code_ONEE": "UC160599",
+  "NS": "SPC0AYZBJ",
+  "Matricule_affectataire": 12193,
+  "NomPrénom": "OUBENNACER YOUNESS",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eda"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170513",
+  "NS": "312C1730182",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46edb"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170517",
+  "NS": "224C1730181",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46edc"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170518",
+  "NS": "224C1730051",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46edd"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170522",
+  "NS": "224C1730183",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ede"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170527",
+  "NS": "224C1730142",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46edf"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170536",
+  "NS": "224C1730040",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee0"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170544",
+  "NS": "224C1730064",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee1"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170545",
+  "NS": "133C1730198",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee2"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170547",
+  "NS": "312C1730542",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee3"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170557",
+  "NS": "224C1730152",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee4"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170562",
+  "NS": "224C1730049",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee5"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170565",
+  "NS": "312C1730134",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee6"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170576",
+  "NS": "224C1730192",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee7"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170584",
+  "NS": "312C1730115",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee8"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170591",
+  "NS": "133C1730138",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ee9"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170592",
+  "NS": "224C1730189",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eea"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170593",
+  "NS": "312C1730133",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eeb"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "SMART LINK",
+  "Modèle": "SMART LINK",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "DP NADOR",
+  "NomPrénom": "DP NADOR",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eec"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "SMART LINK",
+  "Modèle": "SMART LINK",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "DP NADOR",
+  "NomPrénom": "DP NADOR",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eed"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "CISCO",
+  "Modèle": "WS-C2960-24TT-L",
+  "Code_ONEE": "INVISIBLE",
+  "NS": "F0OC1344X1K8",
+  "Matricule_affectataire": "DP NADOR",
+  "NomPrénom": "DP NADOR",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eee"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "CISCO",
+  "Modèle": "WS-C2960-24TT-L",
+  "Code_ONEE": "INVISIBLE",
+  "NS": "FOC1348W0UV",
+  "Matricule_affectataire": "DP NADOR",
+  "NomPrénom": "DP NADOR",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eef"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170417 ",
+  "NS": "T577H802405",
+  "Matricule_affectataire": 9824,
+  "NomPrénom": "MUSTAPHA ESBAI",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef0"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170431 ",
+  "NS": "T577H802572",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef1"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170441",
+  "NS": "T577H802309",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef2"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "il170451",
+  "NS": "T577H802429",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef3"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170394",
+  "NS": "T577H802437",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef4"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170399",
+  "NS": "T577H802454",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef5"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170453",
+  "NS": "T577H802432",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef6"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170461",
+  "NS": "T577H802501",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef7"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170467",
+  "NS": "T577H802530",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef8"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170393",
+  "NS": "T577H802433",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46ef9"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170446",
+  "NS": "T577H802411",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46efa"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI",
+  "Modèle": "B431DN",
+  "Code_ONEE": "IL130460",
+  "NS": "AK15004596",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE PROBLEME DE PHOTOCONDUCTEUR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46efb"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170559",
+  "NS": "312C1730131",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46efc"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170119",
+  "NS": "LB27739",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46efd"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170139",
+  "NS": "LB27663",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46efe"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170096",
+  "NS": "LB27729",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46eff"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170117",
+  "NS": "LB27835",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f00"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170118",
+  "NS": "LB27857",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f01"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170136",
+  "NS": "LB27689",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f02"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170099",
+  "NS": "LB27880",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f03"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170138",
+  "NS": "LB27652",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f04"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170116",
+  "NS": "LB27852",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f05"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170097",
+  "NS": "LB29094",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f06"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170137",
+  "NS": "LB27658",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f07"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170098",
+  "NS": "LB28780",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f08"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170113",
+  "NS": "LB27875",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f09"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "DATAMAX",
+  "Modèle": "O'NEIL RL4e",
+  "Code_ONEE": "ITM170125",
+  "NS": "LB27905",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f0a"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML 3470 ND",
+  "Code_ONEE": "IL111157",
+  "NS": "Z5R9BADB700762",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE SERA RESTITUEE A DSI"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f0b"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML 3470 ND",
+  "Code_ONEE": "IL9067",
+  "NS": "4G50BKCZB00474",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "PARC INFOMATIQUE",
+  "Entité": "DP NADOR",
+  "Remarque": "IMPRIMANTE EN PANNE SERA RESTITUEE A DSI"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f0c"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131811",
+  "NS": "TRF32903RZ",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "C/TIZTOTINE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f0d"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170434",
+  "NS": "NI",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "C/TIZTOTINE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f0e"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI ",
+  "Modèle": "B431DN",
+  "Code_ONEE": "IL130001",
+  "NS": "AK24019803",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "C/TIZTOTINE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f0f"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131835",
+  "NS": "TRF32903HK",
+  "Matricule_affectataire": 49617,
+  "NomPrénom": "ANTAR AMAR",
+  "Entité": "C/TAOUIMA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f10"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M58",
+  "Code_ONEE": "UC9395",
+  "NS": "LMDBPYB",
+  "Matricule_affectataire": 49617,
+  "NomPrénom": "ANTAR AMAR",
+  "Entité": "C/TAOUIMA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f11"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI",
+  "Modèle": "ML5791ECO",
+  "Code_ONEE": "IM130135",
+  "NS": "AK25006608",
+  "Matricule_affectataire": 49617,
+  "NomPrénom": "ANTAR AMAR",
+  "Entité": "C/TAOUIMA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f12"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "NI",
+  "Modèle": "NI",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "C/TAOUIMA",
+  "NomPrénom": "C/TAOUIMA",
+  "Entité": "C/TAOUIMA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f13"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170411",
+  "NS": "NI",
+  "Matricule_affectataire": 49617,
+  "NomPrénom": "ANTAR AMAR",
+  "Entité": "C/TAOUIMA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f14"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111261",
+  "NS": "Z5R9BADB700597",
+  "Matricule_affectataire": 7582,
+  "NomPrénom": "AHMED AZIRAR",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f15"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "NI",
+  "NS": "TRF3120N7X",
+  "Matricule_affectataire": 11707,
+  "NomPrénom": "AZIZ MEJBAR",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f16"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "NI",
+  "NS": "TRF3120N27",
+  "Matricule_affectataire": 12764,
+  "NomPrénom": "LAALAB MOHAMED",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f17"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC132462",
+  "NS": "TRF329030N",
+  "Matricule_affectataire": 10739,
+  "NomPrénom": "MOHAMED LAHLAH",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f18"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC111207",
+  "NS": "CZC1388RMT",
+  "Matricule_affectataire": 7582,
+  "NomPrénom": "AHMED AZIRAR",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f19"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131808",
+  "NS": "TRF3290481",
+  "Matricule_affectataire": 10742,
+  "NomPrénom": "KARIM AKIOUSS",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f1a"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC 170585",
+  "NS": "068C1730192",
+  "Matricule_affectataire": 10742,
+  "NomPrénom": "KARIM AKIOUSS",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f1b"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170468",
+  "NS": "T577H802532",
+  "Matricule_affectataire": 12764,
+  "NomPrénom": "LAALAB MOHAMED",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f1c"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111376",
+  "NS": "Z5R9BADB701181",
+  "Matricule_affectataire": 11707,
+  "NomPrénom": "AZIZ MEJBAR",
+  "Entité": "C/IHADADEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f1d"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111168",
+  "NS": "CZC1388RLK",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/BNICHIKER"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f1e"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 8300 MT",
+  "Code_ONEE": "UC131295",
+  "NS": "TRF329032R",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/IAAZANEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f1f"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC 170555",
+  "NS": "NI",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/IAAZANEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f20"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": " IL170438",
+  "NS": "NI",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/IAAZANEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f21"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI",
+  "Modèle": "B431DN",
+  "Code_ONEE": "IL130460",
+  "NS": "AK15004596",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/BNICHIKER"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f22"
+  },
+  "Sous_famille ": "IMPRIMANTE LASER ",
+  "Marque": "OKI",
+  "Modèle": "ML5791ECO",
+  "Code_ONEE": "IM130136",
+  "NS": "AK25006682",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/BNICHIKER"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f23"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO",
+  "Modèle": "THINKCENTER M58",
+  "Code_ONEE": "UC9488",
+  "NS": "LMDBRHV",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/BNICHIKER"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f24"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "OKI",
+  "Modèle": "B431DN",
+  "Code_ONEE": "IL130132",
+  "NS": "AK15004201",
+  "Matricule_affectataire": 10824,
+  "NomPrénom": "MIMOUN DARKAOUI",
+  "Entité": "C/IAAZANEN"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f25"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111305",
+  "NS": "Z5R9BADB700669",
+  "Matricule_affectataire": 11409,
+  "NomPrénom": "BAYAD ABDELKARIM",
+  "Entité": "C/BNI SIDEL JBEL & LOUTA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f26"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111280",
+  "NS": "CZC1388RQ5",
+  "Matricule_affectataire": 11409,
+  "NomPrénom": "BAYAD ABDELKARIM",
+  "Entité": "C/BNI SIDEL JBEL & LOUTA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f27"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131851",
+  "NS": "TRF32903PH",
+  "Matricule_affectataire": 11409,
+  "NomPrénom": "BAYAD ABDELKARIM",
+  "Entité": "C/BNI SIDEL JBEL & LOUTA"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f28"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "LENOVO ",
+  "Modèle": "ThinkCenter M58",
+  "Code_ONEE": "UC9052",
+  "NS": "SLMDBRWH",
+  "Matricule_affectataire": 11409,
+  "NomPrénom": "BAYAD ABDELKARIM",
+  "Entité": "C/BNI SIDEL JBEL & LOUTA",
+  "Remarque": "LE PC a été restitué à DSI le 14-11-2023"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f29"
+  },
+  "Sous_famille ": "Réseau",
+  "Marque": "INGELEC ARMOIRE",
+  "Modèle": "NI",
+  "Code_ONEE": "NI",
+  "NS": "NI",
+  "Matricule_affectataire": "C/BNICHIKER",
+  "NomPrénom": "C/BNICHKER",
+  "Entité": "C/BNICHIKER"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f2a"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "NI",
+  "NS": "Z5R9BADB701996J",
+  "Matricule_affectataire": "NI",
+  "NomPrénom": "HAJAR SOULAIMANI",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f2b"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111300",
+  "NS": "Z5R9BADB700662R",
+  "Matricule_affectataire": 6939,
+  "NomPrénom": "TALBI ABDESSAMAD",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f2c"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "SL-M4020ND",
+  "Code_ONEE": "IL160275",
+  "NS": "ZDFBBJCH3001QWD",
+  "Matricule_affectataire": 6939,
+  "NomPrénom": "TALBI ABDESSAMAD",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f2d"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "DELL  ",
+  "Modèle": "ELITE 7300 MT",
+  "Code_ONEE": "UC111338",
+  "NS": "CZC1388RS2",
+  "Matricule_affectataire": 6939,
+  "NomPrénom": "TALBI ABDESSAMAD",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f2e"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "UC131833",
+  "NS": "TRF329046J",
+  "Matricule_affectataire": 13028,
+  "NomPrénom": "HAJAR SOULAIMANI",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f2f"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "INTERMEC",
+  "Modèle": "PC 437 Printer",
+  "Code_ONEE": "ITC170575",
+  "NS": "312C1730196",
+  "Matricule_affectataire": 6939,
+  "NomPrénom": "TALBI ABDESSAMAD",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f30"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "SAMSUNG",
+  "Modèle": "ML-3710ND",
+  "Code_ONEE": "IL111539 ",
+  "NS": "Z5R9BADB701996J",
+  "Matricule_affectataire": 13028,
+  "NomPrénom": "HAJAR SOULAIMANI",
+  "Entité": "C/AREKMANE "
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f31"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "DELL  ",
+  "Modèle": "VOSTRO",
+  "Code_ONEE": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE",
+  "NS": "CQQKWX1",
+  "Matricule_affectataire": 6939,
+  "NomPrénom": "TALBI ABDESSAMAD",
+  "Entité": "C/AREKMANE ",
+  "Remarque": "REMPLACÉ PAR LA SOCIÉTÉ DE MANTENANCE"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f32"
+  },
+  "Sous_famille ": "Impression & Numérisation ",
+  "Marque": "RICOH",
+  "Modèle": "SP 4510DN",
+  "Code_ONEE": "IL170471",
+  "NS": "T577H802540",
+  "Matricule_affectataire": 10387,
+  "NomPrénom": "BOUJIDA MUSTAPHA",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+},
+{
+  "_id": {
+    "$oid": "66d21f28dc093adb37e46f33"
+  },
+  "Sous_famille ": "Ordinateur et serveur ",
+  "Marque": "HP",
+  "Modèle": "Elite 8300",
+  "Code_ONEE": "NI",
+  "NS": "TRF32903M8",
+  "Matricule_affectataire": 7730,
+  "NomPrénom": "REDOUAN WAJAGLI",
+  "Entité": "US EL AROUI &  C/BNI OUKILE & C/AFSOU"
+}]

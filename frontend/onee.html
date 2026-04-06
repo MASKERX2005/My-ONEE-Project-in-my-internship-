@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="image/images.png" type="image/x-icon">
+    <title>ONEE</title>
+</head>
+<body>
+
+    <form action="/backend/index.js"  method="get" >  
+        
+        
+                     <a id="a1" href="index.html">👤</a><br>
+                     <label>  NomPrénom:</label><input type="text" id="j1">
+                     <label>Matricule_affectataire:</label><input type="text"  id="j2">
+                     <label>Entité:</label><input type="text"  id="j3">
+                     <label> NS :</label><input type="text"  id="j4">
+                     <label > Code_ONEE:</label><input type="text"  id="j5">
+                     <label > Sous_famille:</label><input type="text"  id="j6">
+                     <label > Marque:</label><input type="text"  id="j7">
+                     <label > Modèle:</label><input type="text"  id="j8">
+                     <label > Remarque:</label><input type="text"  id="j9">
+                    <button  onclick="behavior(this) " value="index.html" id="hightness">Submit</button>
+                    
+                    
+    </form>
+
+                   
+   
+    <script   defer >
+       
+        fetch('http://localhost:8834/data')
+        .then( response =>{
+            return response.json();}
+        )
+        const input1=document.getElementById("j1");
+        const input2=document.getElementById("j2");
+        const input3=document.getElementById("j3");
+        const input4=document.getElementById("j4");
+        const input5=document.getElementById("j5");
+        const input6=document.getElementById("j6");
+        const input7=document.getElementById("j7");
+        const input8=document.getElementById("j8");
+        const input9=document.getElementById("j9");
+        const butto=document.getElementById("hightness");
+    
+    butto.addEventListener('click',(event)=>{
+                    event.preventDefault();
+                })
+        
+        function behavior(link){
+                
+            
+                try {
+                      if(!input1.value==="NomPrénom"||!input2.value==="Matricule_affectataire"||!input3.value==="Entité"||!input4.value==="NS"||!input5.value==="Code_ONEE"||!input6.value==="Sous_famille"||!input7.value==="Marque"||!input8.value==="Modèle"){
+                       
+                        throw new Error ("doesn't exist")
+                        window.alert(Error);
+                    } 
+                    if(!input1.value||!input2.value||!input3.value||!input4.value||!input5.value||!input6.value||!input7.value||!input8.value){
+                       
+                        window.alert("fulfill") 
+                        
+                    } 
+
+                    else{
+                        location.href=link.value;
+
+                    } 
+                   
+                } catch (error) {
+                   window.alert(error);
+                }
+            } 
+    </script> 
+</body>
+</html>

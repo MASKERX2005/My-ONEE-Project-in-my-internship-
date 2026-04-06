@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet"  href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>users data</title>
+  </head>
+  <body style="background-image: none;">
+   
+    <div><button onclick="print()" id="print">🖨️</button></div>
+      <table id="tb">
+        <tr>
+          <th>Id</th>
+          <th>NomPrénom</th>
+          <th>Matricule_affectataire</th>
+          <th>Entité</th>
+          <th>NS</th>
+          <th>Code_ONEE</th>
+          <th> Sous_famille</th>
+          <th>Marque</th>
+          <th>Modèle</th>
+          <th>Remarque</th>
+        </tr>
+      </table>
+
+      <a id="a2" href="onee.html">go to onee</a> 
+    <script   src="dm.js">
+      document.addEventListener('DOMContentLoaded', async () => {
+        try {
+          // Fetch customer data from your server
+          const response = await fetch('http://localhost:8834/data');
+          const customers = await response.json();
+      
+          // Get the table body element
+          const tableBody = document.querySelector('#tb');
+      
+          // Create rows for each customer
+          customers.forEach(customer => {
+            const row = document.createElement('tr');
+      
+            const idCell = document.createElement('td');
+            idCell.textContent = customer.id;
+            row.appendChild(idCell);
+      
+            const NomPrénomCell = document.createElement('td');
+            NomPrénomCell.textContent = customer.NomPrénom;
+            row.appendChild(NomPrénomCell);
+      
+            const Matricule_affectataireCell = document.createElement('td');
+            Matricule_affectataireCell.textContent = customer.Matricule_affectataire;
+            row.appendChild(Matricule_affectataireCell);
+    
+            const EntitéCell = document.createElement('td');
+            EntitéCell.textContent = customer.Entité;
+            row.appendChild(EntitéCell);
+    
+            const NSCell = document.createElement('td');
+            NSCell.textContent = customer.NS;
+            row.appendChild(NSCell);
+    
+    
+            const Code_ONEECell = document.createElement('td');
+            Code_ONEECell.textContent = customer.Code_ONEE;
+            row.appendChild(Code_ONEECell);
+    
+            
+    
+            const Sous_familleCell = document.createElement('td');
+            Sous_familleCell.textContent = customer.Sous_famille;
+            row.appendChild(Sous_familleCell);
+    
+            const MarqueCell = document.createElement('td');
+            MarqueCell.textContent = customer.Marque;
+            row.appendChild(MarqueCell);
+    
+            const ModèleCell = document.createElement('td');
+            ModèleCell.textContent = customer.Modèle;
+            row.appendChild(ModèleCell);
+    
+            const RemarqueCell = document.createElement('td');
+            RemarqueCell.textContent = customer.Remarque;
+            row.appendChild(RemarqueCell);
+    
+            
+      
+            tableBody.appendChild(row);
+          });
+        } catch (error) {
+          console.error('Error fetching customer data:', error);
+        }
+      });
+      
+
+    </script>
+  </body>
+</html>
